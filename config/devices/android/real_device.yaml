@@ -1,0 +1,11 @@
+deviceName: Android Real Device
+
+# Add your actual device UDID after connecting it.
+udid: ""
+
+# Application path will be configured later.
+app: ""
+
+# App package and activity will be configured later.
+appPackage: ""
+appActivity: ""

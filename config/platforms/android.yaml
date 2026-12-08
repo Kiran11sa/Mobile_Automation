@@ -1,0 +1,6 @@
+platformName: Android
+automationName: UiAutomator2
+
+noReset: false
+autoGrantPermissions: true
+newCommandTimeout: 120
