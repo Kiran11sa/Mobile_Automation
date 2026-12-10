@@ -6,6 +6,14 @@ from src.mobile_framework.drivers.android.android_driver import (
     create_android_driver
 )
 from src.mobile_framework.drivers.driver_factory import DriverFactory
+from src.mobile_framework.logging.logger import configure_logger
+# from src.mobile_framework.logging.logger import get_logger
+#
+#
+def pytest_configure(config):
+    platform = config.getoption("--platform")
+
+    configure_logger(platform=platform)
 
 def pytest_addoption(parser):
 
